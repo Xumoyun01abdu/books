@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutubxona.uz - Bosh sahifa</title>
+     {% include 'components/_scripts.html' %}
+    {% include 'components/_styles.html' %}
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-blue-100 min-h-screen flex flex-col">
+     <!-- Navbar  -->
+    {% include 'components/_navbar.html' %}
+
+     <!-- Main Content  -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+	    {% block content %}
+
+		{% endblock content%}
+    </main>
+     <!-- Footer  -->
+	{% include 'components/_footer.html' %}
+
+</body>
+</html>

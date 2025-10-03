@@ -1,0 +1,25 @@
+<nav class="bg-gradient-to-r from-blue-600 to-blue-800 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="{% url 'index' %}" class="text-white text-2xl font-bold hover:text-blue-200 transition">
+                        📚 Kutubxona.uz
+                    </a>
+                </div>
+                <div class="flex space-x-4">
+	                {% if user.is_authenticated %}
+                    <a href="{% url 'logout' %}" class="text-white hover:bg-blue-700 px-4 py-2 rounded-md transition font-medium">
+                        Log out
+                    </a>
+	                {% else %}
+	                 <a href="{% url 'login' %}" class="text-white hover:bg-blue-700 px-4 py-2 rounded-md transition font-medium">
+                        Login
+                    </a>
+                    <a href="{% url 'register' %}" class="text-white hover:bg-blue-700 px-4 py-2 rounded-md transition font-medium">
+                        Register
+                    </a>
+	                {% endif %}
+                </div>
+            </div>
+        </div>
+    </nav>
